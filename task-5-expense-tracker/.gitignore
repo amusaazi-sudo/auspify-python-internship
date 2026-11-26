@@ -1,0 +1,3 @@
+# Personal expense data and exports stay on your computer
+*.db
+*.csv
